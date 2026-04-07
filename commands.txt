@@ -6,3 +6,5 @@ huggingface-cli download Wan-AI/Wan2.2-I2V-A14B \
 modelscope download Wan-AI/Wan2.2-I2V-A14B --local_dir ./Wan2.2-I2V-A14B --exclude "high_noise_model/*"
 
 Photorealistic image, preserve all original details, textures, colors, composition, and text exactly as they are. No changes to structure or content.
+
+High quality photograph. Identical to input. Preserve every detail, edge, color, and text perfectly. Do not alter anything.
